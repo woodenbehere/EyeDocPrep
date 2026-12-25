@@ -1,0 +1,59 @@
+/* Achievements: badges like a lens, clouded until earned */
+.awards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px 18px;
+}
+.awards li {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+.awards li > span {
+  display: grid;
+  gap: 2px;
+}
+.badge {
+  width: 52px;
+  height: 52px;
+}
+.b-rim {
+  fill: var(--panel2);
+  stroke: var(--line);
+  stroke-width: 2;
+}
+.b-ink {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.6;
+}
+.badge.on .b-rim {
+  fill: var(--green);
+  stroke: var(--green);
+}
+.badge.on .b-ink {
+  stroke: var(--on);
+  opacity: 1;
+}
+.badge.hours.on .b-rim {
+  fill: var(--red);
+  stroke: var(--red);
+}
+.badge.grades.on .b-rim {
+  fill: var(--clear);
+  stroke: var(--clear);
+}
+.badge.study.on .b-rim {
+  fill: var(--ink);
+  stroke: var(--ink);
+}
+.badge.study.on .b-ink {
+  stroke: var(--bg);
+}
+.got {
+  color: var(--green);
+}

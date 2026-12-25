@@ -1,0 +1,96 @@
+/* Colours and type: a bright exam room by day, a slit lamp's cobalt and green at night */
+:root {
+  --bg: #eef2ef;
+  --panel: #ffffff;
+  --panel2: #e3e9e5;
+  --line: #cdd6d0;
+  --ink: #10201a;
+  --muted: #52625a;
+  --green: #0a7044;
+  --green-soft: #d6ebdf;
+  --red: #b8262b;
+  --red-soft: #f7dedd;
+  --on: #ffffff;
+  --clear: #2f6fb0;
+  --slab: 'Zilla Slab', Rockwell, 'Roboto Slab', Georgia, serif;
+  color-scheme: light;
+}
+:root.dark {
+  --bg: #0b1020;
+  --panel: #141b33;
+  --panel2: #202a4b;
+  --line: #2f3a61;
+  --ink: #e8edfb;
+  --muted: #a3aecd;
+  --green: #86e07a;
+  --green-soft: #1d3f35;
+  --red: #ff8b80;
+  --red-soft: #47232f;
+  --on: #0b1020;
+  --clear: #7db4ff;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 70px;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.5 system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  padding-bottom: calc(76px + env(safe-area-inset-bottom));
+}
+h1,
+h2,
+h3 {
+  font-family: var(--slab);
+  line-height: 1.2;
+  margin: 0;
+  text-wrap: balance;
+}
+h1 {
+  font-size: 28px;
+}
+h2 {
+  font-size: 20px;
+}
+h3 {
+  font-size: 17px;
+}
+p {
+  margin: 0;
+}
+small {
+  font-size: 13px;
+  color: var(--muted);
+  display: block;
+  font-weight: 400;
+}
+.muted {
+  color: var(--muted);
+}
+.small {
+  font-size: 13.5px;
+}
+.big {
+  font-size: 19px;
+}
+a {
+  color: var(--green);
+}
+:focus-visible {
+  outline: 3px solid var(--clear);
+  outline-offset: 2px;
+}

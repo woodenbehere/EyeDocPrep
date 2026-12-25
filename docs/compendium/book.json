@@ -1,0 +1,179 @@
+{
+ "parts": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "icon": "📖",
+   "blurb": "What the app does, how the code is laid out and built, and how to read this book.",
+   "items": [
+    {
+     "chapter": "welcome"
+    },
+    {
+     "chapter": "the-app"
+    },
+    {
+     "chapter": "code-layout"
+    },
+    {
+     "chapter": "build-and-tools"
+    },
+    {
+     "chapter": "javascript-primer"
+    },
+    {
+     "folder": "project"
+    }
+   ]
+  },
+  {
+   "id": "foundations",
+   "title": "Foundations",
+   "icon": "🧱",
+   "blurb": "The saved record, dates, and how screens are drawn.",
+   "items": [
+    {
+     "chapter": "saved-data"
+    },
+    {
+     "chapter": "drawing-the-screen"
+    },
+    {
+     "folder": "core"
+    },
+    {
+     "folder": "data"
+    }
+   ]
+  },
+  {
+   "id": "grades",
+   "title": "Grades and hours",
+   "icon": "🅰️",
+   "blurb": "GPA, TOPS, volunteer hours and activities.",
+   "items": [
+    {
+     "chapter": "grades-and-tops"
+    },
+    {
+     "folder": "grades"
+    },
+    {
+     "folder": "hours"
+    }
+   ]
+  },
+  {
+   "id": "path",
+   "title": "The path",
+   "icon": "👁️",
+   "blurb": "The eye chart, the steps, the home screen and achievements.",
+   "items": [
+    {
+     "chapter": "the-eye-chart"
+    },
+    {
+     "chapter": "achievements"
+    },
+    {
+     "folder": "path"
+    },
+    {
+     "folder": "home"
+    },
+    {
+     "folder": "awards"
+    }
+   ]
+  },
+  {
+   "id": "study",
+   "title": "Study",
+   "icon": "🧠",
+   "blurb": "Spaced review, the quiz, the eye diagram and ordering drills.",
+   "items": [
+    {
+     "chapter": "spaced-review"
+    },
+    {
+     "chapter": "the-eye-diagram"
+    },
+    {
+     "folder": "study"
+    }
+   ]
+  },
+  {
+   "id": "reports",
+   "title": "Reports",
+   "icon": "📄",
+   "blurb": "The PDF writer and the eight reports.",
+   "items": [
+    {
+     "chapter": "reports"
+    },
+    {
+     "chapter": "the-pdf-writer"
+    },
+    {
+     "folder": "reports"
+    }
+   ]
+  },
+  {
+   "id": "around",
+   "title": "Around the app",
+   "icon": "⚙️",
+   "blurb": "Settings, backup, installing, working offline.",
+   "items": [
+    {
+     "chapter": "backup-and-offline"
+    },
+    {
+     "folder": "app"
+    }
+   ]
+  },
+  {
+   "id": "look",
+   "title": "The look",
+   "icon": "🎨",
+   "blurb": "Colors and every stylesheet.",
+   "items": [
+    {
+     "chapter": "the-look"
+    },
+    {
+     "folder": "css"
+    }
+   ]
+  }
+ ],
+ "appendix": [
+  {
+   "route": "examples",
+   "title": "Live examples",
+   "icon": "🧪"
+  },
+  {
+   "route": "issues",
+   "title": "Optimizations & corrections",
+   "icon": "🛠️"
+  },
+  {
+   "route": "index",
+   "title": "Index of every function",
+   "icon": "🔤"
+  },
+  {
+   "route": "gallery",
+   "title": "Screenshot gallery",
+   "icon": "🖼️"
+  },
+  {
+   "route": "status",
+   "title": "What's explained so far",
+   "icon": "✅"
+  }
+ ]
+}

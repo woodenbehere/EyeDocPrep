@@ -1,0 +1,217 @@
+{
+ "390-dark-0-first-open": {
+  "caption": "The first time it opens (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-1-settings": {
+  "caption": "Settings (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-10-honors": {
+  "caption": "Activities and honors (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-11-card": {
+  "caption": "A flash card (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-12-card-turned": {
+  "caption": "A card turned over (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-13-quiz": {
+  "caption": "A quiz question answered (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-14-eye": {
+  "caption": "Label the eye (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-15-order": {
+  "caption": "Put it in order (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-16-pdf-ready": {
+  "caption": "A finished PDF (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-2-home": {
+  "caption": "Home (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-3-grades": {
+  "caption": "Grades and TOPS (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-4-hours": {
+  "caption": "Hours (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-5-study": {
+  "caption": "Study (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-6-path": {
+  "caption": "The path (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-7-awards": {
+  "caption": "Achievements (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-8-reports": {
+  "caption": "Reports (iPhone, dark)",
+  "files": []
+ },
+ "390-dark-9-class-form": {
+  "caption": "Changing a class (iPhone, dark)",
+  "files": []
+ },
+ "390-light-0-first-open": {
+  "caption": "The first time it opens (iPhone, light)",
+  "files": []
+ },
+ "390-light-1-settings": {
+  "caption": "Settings (iPhone, light)",
+  "files": []
+ },
+ "390-light-10-honors": {
+  "caption": "Activities and honors (iPhone, light)",
+  "files": []
+ },
+ "390-light-11-card": {
+  "caption": "A flash card (iPhone, light)",
+  "files": []
+ },
+ "390-light-12-card-turned": {
+  "caption": "A card turned over (iPhone, light)",
+  "files": []
+ },
+ "390-light-13-quiz": {
+  "caption": "A quiz question answered (iPhone, light)",
+  "files": []
+ },
+ "390-light-14-eye": {
+  "caption": "Label the eye (iPhone, light)",
+  "files": []
+ },
+ "390-light-15-order": {
+  "caption": "Put it in order (iPhone, light)",
+  "files": []
+ },
+ "390-light-16-pdf-ready": {
+  "caption": "A finished PDF (iPhone, light)",
+  "files": []
+ },
+ "390-light-2-home": {
+  "caption": "Home (iPhone, light)",
+  "files": [
+   "home/0800"
+  ]
+ },
+ "390-light-3-grades": {
+  "caption": "Grades and TOPS (iPhone, light)",
+  "files": []
+ },
+ "390-light-4-hours": {
+  "caption": "Hours (iPhone, light)",
+  "files": []
+ },
+ "390-light-5-study": {
+  "caption": "Study (iPhone, light)",
+  "files": [
+   "study/0510"
+  ]
+ },
+ "390-light-6-path": {
+  "caption": "The path (iPhone, light)",
+  "files": [
+   "path/",
+   "0040-eye"
+  ]
+ },
+ "390-light-7-awards": {
+  "caption": "Achievements (iPhone, light)",
+  "files": [
+   "0060-ach"
+  ]
+ },
+ "390-light-8-reports": {
+  "caption": "Reports (iPhone, light)",
+  "files": []
+ },
+ "390-light-9-class-form": {
+  "caption": "Changing a class (iPhone, light)",
+  "files": [
+   "0070-pop"
+  ]
+ },
+ "884-light-0-first-open": {
+  "caption": "The first time it opens (unfolded, light)",
+  "files": []
+ },
+ "884-light-1-settings": {
+  "caption": "Settings (unfolded, light)",
+  "files": []
+ },
+ "884-light-10-honors": {
+  "caption": "Activities and honors (unfolded, light)",
+  "files": []
+ },
+ "884-light-11-card": {
+  "caption": "A flash card (unfolded, light)",
+  "files": []
+ },
+ "884-light-12-card-turned": {
+  "caption": "A card turned over (unfolded, light)",
+  "files": []
+ },
+ "884-light-13-quiz": {
+  "caption": "A quiz question answered (unfolded, light)",
+  "files": []
+ },
+ "884-light-14-eye": {
+  "caption": "Label the eye (unfolded, light)",
+  "files": []
+ },
+ "884-light-15-order": {
+  "caption": "Put it in order (unfolded, light)",
+  "files": []
+ },
+ "884-light-16-pdf-ready": {
+  "caption": "A finished PDF (unfolded, light)",
+  "files": []
+ },
+ "884-light-2-home": {
+  "caption": "Home (unfolded, light)",
+  "files": []
+ },
+ "884-light-3-grades": {
+  "caption": "Grades and TOPS (unfolded, light)",
+  "files": []
+ },
+ "884-light-4-hours": {
+  "caption": "Hours (unfolded, light)",
+  "files": []
+ },
+ "884-light-5-study": {
+  "caption": "Study (unfolded, light)",
+  "files": []
+ },
+ "884-light-6-path": {
+  "caption": "The path (unfolded, light)",
+  "files": []
+ },
+ "884-light-7-awards": {
+  "caption": "Achievements (unfolded, light)",
+  "files": []
+ },
+ "884-light-8-reports": {
+  "caption": "Reports (unfolded, light)",
+  "files": []
+ },
+ "884-light-9-class-form": {
+  "caption": "Changing a class (unfolded, light)",
+  "files": []
+ }
+}

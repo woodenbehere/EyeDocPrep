@@ -1,0 +1,149 @@
+/* Study: flash cards, quiz answers, the eye diagram and the ordering drill */
+.deck {
+  gap: 9px;
+}
+.flash {
+  min-height: 270px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--ink);
+  font:
+    18px/1.45 system-ui,
+    sans-serif;
+  text-align: center;
+  cursor: pointer;
+}
+.flash b {
+  font: 700 31px/1.15 var(--slab);
+  overflow-wrap: anywhere;
+}
+.flash em {
+  color: var(--muted);
+  font-size: 16px;
+  font-style: normal;
+}
+.flash.turned {
+  border-color: var(--green);
+  cursor: default;
+}
+.options {
+  display: grid;
+  gap: 9px;
+}
+.options .btn {
+  text-align: left;
+  font-weight: 500;
+}
+.options .btn:disabled {
+  color: var(--ink);
+  opacity: 1;
+  cursor: default;
+}
+.order {
+  margin: 0;
+  padding-left: 26px;
+  font-weight: 600;
+}
+.order li {
+  padding: 4px 0;
+}
+.order:empty {
+  display: none;
+}
+.said {
+  min-height: 3em;
+}
+.terms {
+  margin: 0;
+}
+.terms dt {
+  font-weight: 700;
+}
+.terms dd {
+  margin: 0 0 12px;
+}
+.eyebox {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 6px;
+}
+.eye {
+  display: block;
+  width: 100%;
+  max-height: 60vh;
+}
+.eye [data-part] {
+  cursor: pointer;
+}
+.e-sclera {
+  fill: #f1efe8;
+  stroke: #9a9a90;
+  stroke-width: 1.5;
+}
+.e-choroid {
+  fill: #97323a;
+}
+.e-retina {
+  fill: #eda65b;
+}
+.e-vitreous {
+  fill: #d9e9f5;
+}
+.e-cut {
+  fill: var(--panel);
+}
+.e-aqueous {
+  fill: #b5dcec;
+}
+.e-cornea {
+  fill: #5c9cc0;
+}
+.e-ciliary {
+  fill: #a8553f;
+}
+.e-iris {
+  fill: #2d7f58;
+}
+.e-pupil {
+  fill: #16202b;
+}
+.e-lens {
+  fill: #fbe9ae;
+  stroke: #b28a26;
+  stroke-width: 1.5;
+}
+.e-macula {
+  fill: #c62b2b;
+}
+.e-nerve {
+  fill: #dfc04c;
+  stroke: #8b741f;
+  stroke-width: 1.5;
+}
+.e-zonule,
+.e-light path {
+  fill: none;
+  stroke: #6b5a2a;
+  stroke-width: 1.2;
+  pointer-events: none;
+}
+.e-light path {
+  stroke: #d08a00;
+  stroke-width: 1.8;
+  stroke-dasharray: 7 4;
+}
+.e-dot {
+  fill: #ffffff;
+  stroke: #10201a;
+  stroke-width: 3.5;
+  pointer-events: none;
+}
