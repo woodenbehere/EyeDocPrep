@@ -4,7 +4,7 @@
   "lede": "Every part of the app's code, explained: the eye chart that comes into focus, spaced review for anatomy cards, GPA and TOPS maths, a PDF writer with no library, and every file of the rest.",
   "searchExample": "eyeChart, nextCard, GPA",
   "version": "eyedocprep-(v[\\d.]+)",
-  "credits": "Jacoby / Parden Web Apps 2026",
+  "credits": "Parden Web Apps 2026",
   "email": "jdparden@gmail.com",
   "venmo": "James-Parden",
   "background": "#0b1020",

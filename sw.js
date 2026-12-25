@@ -1,6 +1,6 @@
 // EyeDocPrep service worker: works offline after the first visit.
 // Bump VERSION whenever you replace index.html so phones pick up the update.
-const VERSION = "eyedocprep-v1";
+const VERSION = "eyedocprep-v2";
 const CORE = ["./", "index.html", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"];
 

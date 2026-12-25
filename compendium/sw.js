@@ -1,6 +1,6 @@
 /* Code Compendium service worker: the app shell is kept offline; data is served from the cache and refreshed in the
    background. BUILD changes whenever the compendium is rebuilt (tools/compendium.mjs writes it), which clears old caches. */
-const BUILD = 'v1-11098c0f53';
+const BUILD = 'v2-70bb16b517';
 /* every app's compendium shares one site, so caches are named for this one's folder; only its own old ones are cleared */
 const PREFIX = 'compendium:' + self.registration.scope + ':';
 const CACHE = PREFIX + BUILD;
