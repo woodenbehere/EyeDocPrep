@@ -647,8 +647,7 @@ const dataHash = sha([...outFiles.values(), ...['index.html', 'app.js', 'try.js'
   const ip = path.join(ROOT, 'compendium', 'index.html');
   const e = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
   const credits = `<footer class="credits">${e(CFG.app)} · Code Compendium · ${e(CFG.credits || '')} ·
-  <a href="mailto:${e(CFG.email)}">${e(CFG.email)}</a> ·
-  <a href="https://venmo.com/${e(CFG.venmo)}" target="_blank" rel="noopener">Donate (Venmo @${e(CFG.venmo)})</a></footer>`;
+  <a href="mailto:${e(CFG.email)}">${e(CFG.email)}</a></footer>`;
   let h = read(ip);
   h = h
     .replace(/<title>[^<]*<\/title>/, `<title>Code Compendium · ${e(CFG.app)}</title>`)

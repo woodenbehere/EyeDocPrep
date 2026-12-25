@@ -1,5 +1,9 @@
 # Changelog
 
+## v3 (December 25, 2026)
+
+The Donate link is gone from the footer.
+
 ## v2 (December 25, 2026)
 
 The footer reads "Parden Web Apps 2026".
